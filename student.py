@@ -1,6 +1,6 @@
 name = "sushma"
 age = 27
-course = "Computer Science"
+course = "Computer Sciences"
 
 print("Student Name:", name)
 print("Age:", age)
