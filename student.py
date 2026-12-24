@@ -9,3 +9,5 @@ marks = 85
 print("Marks:", marks)
 email = "student@example.com"
 print("Email:", email)
+attendance = 95
+print("Attendance:", attendance, "%")
